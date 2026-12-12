@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Data Analytics Advisor",
+  "description": "Upload CSV or Excel datasets for automatic schema profiling, data quality diagnostics, preprocessing recommendations, and interactive data exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
